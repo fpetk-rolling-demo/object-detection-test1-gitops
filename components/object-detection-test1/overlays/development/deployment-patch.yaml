@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: quay.io/redhat-ai-dev/ai-template-bootstrap-app:latest # use pre-built to bootstrap
+        - image: quay.io/tpetkos/object-detection-test1:545e5e1b4bb44de50ea37c535087f9cdffbbd81f@sha256:ecdd0fceb8fc9b09727b3ec51c2b7b89f19ed5edca5458e57db06fb7457eb0f9 # use pre-built to bootstrap
           name: app-inference
